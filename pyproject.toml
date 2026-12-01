@@ -1,5 +1,5 @@
 [project]
-name = "classworkproject"
+name = "harm_view"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [project.scripts]
-classworkproject = "classworkproject:main"
+APP = "harm_view:main"
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]
